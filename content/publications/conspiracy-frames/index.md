@@ -20,7 +20,7 @@ publishDate: '2026-03-19T00:00:00Z'
 publication_types: ['1']
 
 publication: '**To appear** in *Findings of the Association for Computational Linguistics: EACL 2026* (European Chapter of the Association for Computational Linguistics). Preprint available on arXiv.'
-publication_short: 'Findings of EACL 2026 (to appear)'
+publication_short: '*Findings of EACL 2026 (to appear)*'
 
 abstract: 'Conspiracy theories are anti-authoritarian narratives that lead to social conflict, impacting how
 people perceive political information. To help
