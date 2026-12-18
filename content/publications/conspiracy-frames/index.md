@@ -16,11 +16,11 @@ doi: ''
 # Schedule page publish date
 publishDate: '2026-03-19T00:00:00Z'
 
-# Publication type: 3 = Preprint / Under Review
-publication_types: ['3']
+# Publication type: 1 = Conference paper
+publication_types: ['1']
 
-publication: '**[UNDER REVIEW]** — Preprint available on arXiv'
-publication_short: '**UNDER REVIEW**'
+publication: '**To appear** in *Findings of the Association for Computational Linguistics: EACL 2026* (European Chapter of the Association for Computational Linguistics). Preprint available on arXiv.'
+publication_short: 'Findings of EACL 2026 (to appear)'
 
 abstract: 'Conspiracy theories are anti-authoritarian narratives that lead to social conflict, impacting how
 people perceive political information. To help
@@ -36,18 +36,19 @@ potential; the mapping of annotated spans with
 FrameNet shows abstract semantic patterns
 (e.g., ‘Kinship’, ‘Ingest_substance’) that potentially pave the way for a more semanticallyand semiotically-aware detection of conspiratorial narratives.'
 
-summary: 'Introducing the Conspiracy Frame and Con.Fra. dataset to understand and detect conspiratorial narratives using frame-semantics, semiotics, and Large Language Models.'
+summary: 'Introducing the Conspiracy Frame and Con.Fra. dataset to understand and detect conspiratorial narratives using frame-semantics, semiotics, and Large Language Models. To appear in Findings of EACL 2026.'
 
 tags:
   - Conspiracy Theories
   - Frame Semantics
   - Large Language Models
   - In-Context Learning
+  - EACL 2026
 
 featured: true
 
 # Links
-url_pdf: ''
+url_pdf: 'https://arxiv.org/pdf/2603.21368'
 url_code: ''
 url_dataset: ''
 url_poster: ''
